@@ -1,6 +1,6 @@
 # mktables
 
-This is basically just a hidden firewall rule.
+This is basically just a hidden firewall rule. Used for a cybersecurity class at RIT
 
 mktables is a kernel module that uses netfilter to hook the Linux network stack. In this scenario, the NF_IP_PRE_ROUTING hook is used to run a handle function before any routing decisions are made with a packet, incoming or outgoing. With the current configuration (PORT=0x50 or PORT=80 if you convert to decimal), any incoming packets with a destination port of 80 will be dropped.
 
